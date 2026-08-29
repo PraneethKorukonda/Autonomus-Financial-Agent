@@ -70,9 +70,6 @@ This opens `http://localhost:8501`. Try a question like:
 
 > What are the primary risk factors mentioned in the SEC filing regarding supply chain, and has there been any news this week confirming those risks?
 
-## 6. (Optional) Watch the traces
-
-If you set `LANGCHAIN_API_KEY`, log into https://smith.langchain.com and open the **Multi-Agent-Research** project to see a live trace of the Researcher pulling context, calling Tavily, and the Critic's approve/revise loop, with token costs per step.
 
 ## Notes on how it works
 
