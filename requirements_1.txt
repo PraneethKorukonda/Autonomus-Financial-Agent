@@ -1,0 +1,12 @@
+langgraph
+qdrant-client
+openai
+langchain-openai
+langchain-community
+langchain-qdrant
+unstructured
+tavily-python
+streamlit
+python-dotenv
+pydantic
+pypdf
